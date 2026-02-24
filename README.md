@@ -42,9 +42,10 @@ The objective was to identify revenue trends, customer ordering patterns, and pr
 ---
 
 ## 📁 Files Included
-- Pizza Dashboard (PDF)
-- SQL Queries (to be added)
-- Project Documentation
+
+- pizza_sales_dashboard.pdf – Final interactive dashboard exported from Excel
+- sql_queries.sql – Complete SQL queries used for KPI calculations and analysis
+- README.md – Project overview, insights, and business recommendations
 
 ---
 
